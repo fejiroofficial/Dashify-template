@@ -71,6 +71,15 @@ const Nav = () => {
                   FAQ
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/waitlist"
+                  className="block text-white hover:text-[#D4D4D4]"
+                  onClick={toggleMenu}
+                >
+                  waitlist
+                </Link>
+              </li>
             </ul>
             <div className="block lg:hidden mt-6">
               <Button>Create Dashboard</Button>
@@ -80,25 +89,35 @@ const Nav = () => {
       )}
       <ul className="hidden lg:flex gap-4">
         <li>
-          <Link href="#features" className="text-white hover:text-[#D4D4D4]">
+          <Link href="#features" className="text-white hover:text-[#D4D4D4] ">
             Features
           </Link>
         </li>
         <li>
-          <Link href="#HowItWorks" className="text-white hover:text-[#D4D4D4]">
+          <Link href="#HowItWorks" className="text-white hover:text-[#D4D4D4] ">
             How it Works
           </Link>
         </li>
         <li>
-          <Link href="#pricing" className="text-white hover:text-[#D4D4D4]">
+          <Link href="#pricing" className="text-white hover:text-[#D4D4D4] ">
             Pricing
           </Link>
         </li>
         <li>
-          <Link href="#faq" className="text-white hover:text-[#D4D4D4]">
+          <Link href="#faq" className="text-white hover:text-[#D4D4D4] ">
             FAQ
           </Link>
+        
         </li>
+        <li>
+                <Link
+                  href="/waitlist"
+                  className="block text-white hover:text-[#D4D4D4] "
+                  onClick={toggleMenu}
+                >
+                  waitlist
+                </Link>
+              </li>
       </ul>
     </nav>
   );
